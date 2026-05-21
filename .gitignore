@@ -1,5 +1,6 @@
 API/CodePulse.slnx
 # Ignore bin and obj folders
+API/CodePulse/.vs/
 API/CodePulse/CodePulse.API/obj/
 API/CodePulse/CodePulse.API/bin/
 API/CodePulse/CodePulse.API/WeatherForecast
